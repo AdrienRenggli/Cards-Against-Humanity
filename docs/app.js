@@ -280,34 +280,51 @@ function renderHome() {
   return `
     ${renderTopbar()}
     <div class="home-wrap">
-      <div class="home-grid">
-        <div class="hero-card">
-          <div>
-            <div class="hero-title">Cards<br>Against<br>Humanity.</div>
-            <p class="hero-sub">A party game for horrible people. Play on your own phone, synced live across any room.</p>
+      <div class="home-stack">
+        <div class="home-grid">
+          <div class="hero-card">
+            <div>
+              <div class="hero-title">Cards<br>Against<br>Humanity.</div>
+              <p class="hero-sub">A party game for horrible people. Play on your own phone, synced live across any room.</p>
+            </div>
+            <div class="card-mark">${CARD_MARK_SVG(true)} REAL-TIME MULTIPLAYER</div>
           </div>
-          <div class="card-mark">${CARD_MARK_SVG(true)} REAL-TIME MULTIPLAYER</div>
+
+          <div class="entry-panel">
+            <div>
+              <label class="field-label" for="nameInput">Your Name</label>
+              <input id="nameInput" class="text-input" type="text" maxlength="20" placeholder="e.g. Alex" value="${escapeHtml(store.name)}" />
+            </div>
+
+            <div>
+              <button id="createRoomBtn" class="btn btn-black">Create New Pool</button>
+            </div>
+
+            <div class="divider">or join with code</div>
+
+            <div>
+              <label class="field-label" for="codeInput">6-Digit Pool Code</label>
+              <input id="codeInput" class="text-input code-input" type="text" inputmode="numeric" maxlength="6" placeholder="000000" value="${escapeHtml(store.codeInput)}" />
+            </div>
+
+            <button id="joinRoomBtn" class="btn btn-white">Join Pool</button>
+          </div>
         </div>
 
-        <div class="entry-panel">
-          <div>
-            <label class="field-label" for="nameInput">Your Name</label>
-            <input id="nameInput" class="text-input" type="text" maxlength="20" placeholder="e.g. Alex" value="${escapeHtml(store.name)}" />
-          </div>
-
-          <div>
-            <button id="createRoomBtn" class="btn btn-black">Create New Pool</button>
-          </div>
-
-          <div class="divider">or join with code</div>
-
-          <div>
-            <label class="field-label" for="codeInput">6-Digit Pool Code</label>
-            <input id="codeInput" class="text-input code-input" type="text" inputmode="numeric" maxlength="6" placeholder="000000" value="${escapeHtml(store.codeInput)}" />
-          </div>
-
-          <button id="joinRoomBtn" class="btn btn-white">Join Pool</button>
-        </div>
+        <aside class="disclaimer-card" aria-label="Disclaimer and content warning">
+          <div class="disclaimer-title">Disclaimer &amp; Content Warning</div>
+          <ul class="disclaimer-list">
+            <li>
+              <strong>No Affiliation:</strong> This is an independent, non-commercial fan project. I am in no way affiliated with, endorsed by, or sponsored by Cards Against Humanity LLC. Visit their official website at <a href="https://www.cardsagainsthumanity.com/" target="_blank" rel="noopener noreferrer">cardsagainsthumanity.com</a>.
+            </li>
+            <li>
+              <strong>Mature Content &amp; Language:</strong> Like the original game, the cards in this project cover sensitive, offensive, and taboo topics and include explicit, harsh language. It is intended strictly for adult players who are comfortable with dark humor.
+            </li>
+            <li>
+              <strong>Support the Real Company:</strong> Cards Against Humanity is genuinely a great company&mdash;if you enjoy the game, please support them by buying an official copy from <a href="https://www.cardsagainsthumanity.com/" target="_blank" rel="noopener noreferrer">cardsagainsthumanity.com</a>. They also make a free print-and-play PDF of the game available for anyone to download, and their official website links to free online versions as well.
+            </li>
+          </ul>
+        </aside>
       </div>
     </div>
   `;

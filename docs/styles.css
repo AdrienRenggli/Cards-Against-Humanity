@@ -130,9 +130,16 @@ button, input {
   padding: 24px 16px;
 }
 
-.home-grid {
+.home-stack {
   width: 100%;
   max-width: 780px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.home-grid {
+  width: 100%;
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 24px;
@@ -731,4 +738,50 @@ button, input {
   font-weight: 800;
   margin: 10px 0;
   letter-spacing: -0.03em;
+}
+
+/* Disclaimer & Content Warning */
+.disclaimer-card {
+  background: var(--white);
+  border: 1.5px solid var(--gray-1);
+  border-radius: var(--radius-card);
+  padding: 20px 24px;
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.disclaimer-title {
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--black);
+}
+
+.disclaimer-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 13px;
+  line-height: 1.48;
+  color: var(--gray-3);
+}
+
+.disclaimer-list strong {
+  color: var(--black);
+  font-weight: 700;
+}
+
+.disclaimer-list a {
+  color: var(--black);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.disclaimer-list a:hover {
+  opacity: 0.7;
 }
