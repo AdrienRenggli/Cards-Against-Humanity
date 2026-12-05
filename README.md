@@ -27,7 +27,7 @@ Play it [here](https://adrien.renggli.dev/Cards-Against-Humanity/).
 
 ## Architecture
 
-- **Frontend (`public/index.html`):** Single-file static SPA (vanilla HTML/CSS/JS, no build step or bundler required).
+- **Frontend (`docs/`):** Three files for the static SPA (vanilla HTML/CSS/JS, no build step or bundler required).
 - **Backend (`src/index.js`):** Cloudflare Worker that routes `/ws/<6-digit-code>` connections to an isolated `GameRoom` Durable Object instance backed by SQLite storage.
 - **Deck (`src/deck.js`):** Modular Black and White card arrays with automatic discard reshuffling.
 
@@ -88,7 +88,7 @@ npx wrangler tail
 1. Deploy the Worker backend first with `npx wrangler deploy` and copy its `https://...workers.dev` URL.
 2. In `public/index.html`, set `WORKER_ORIGIN` near the top of the `<script>` tag (no trailing slash):
    ```js
-   const WORKER_ORIGIN = "https://cah-party.<your-subdomain>.workers.dev";
+   const WORKER_ORIGIN = "https://cards-against-humanity.<your-subdomain>.workers.dev";
    ```
 3. Push `index.html` to your GitHub repository (either at the root of `main` or inside `/docs`).
 4. Go to **Repository Settings → Pages**, set **Source** to **Deploy from a branch**, select `main` and `/` (or `/docs`), and save.
