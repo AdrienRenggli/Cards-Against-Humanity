@@ -24,7 +24,7 @@ A minimalist, real-time multiplayer implementation of Cards Against Humanity des
 ## Project Structure
 
 ```text
-cah-party/
+Cards-Against-Humanity/
 ├── wrangler.jsonc      # Cloudflare Worker, Static Assets, and Durable Object config
 ├── src/
 │   ├── index.js        # Worker router + GameRoom Durable Object
