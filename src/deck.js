@@ -217,7 +217,7 @@ export const WHITE_CARDS = [
   "Attitude.",
   "AXE Body Spray.",
   "Boogers.",
-  "Cards Against Humanity.",
+  "Deck Against Humanity.",
   "Child beauty pageants.",
   "Cockfights.",
   "Cuddling.",

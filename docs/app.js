@@ -223,7 +223,7 @@ function renderBlackCard(card) {
     <div class="cah-card black">
       <div class="card-text">${formatBlackText(card.text)}</div>
       <div class="card-footer">
-        <span class="card-mark">${CARD_MARK_SVG(true)} CARDS AGAINST HUMANITY</span>
+        <span class="card-mark">${CARD_MARK_SVG(true)} DECK AGAINST HUMANITY</span>
         ${pickBadge}
       </div>
     </div>
@@ -257,7 +257,7 @@ function renderTopbar() {
     <header class="topbar">
       <div class="brand">
         ${CARD_MARK_SVG(true)}
-        <span>Cards Against Humanity</span>
+        <span>Deck Against Humanity</span>
       </div>
       ${
         inRoom
@@ -284,7 +284,7 @@ function renderHome() {
         <div class="home-grid">
           <div class="hero-card">
             <div>
-              <div class="hero-title">Cards<br>Against<br>Humanity.</div>
+              <div class="hero-title">Deck<br>Against<br>Humanity.</div>
               <p class="hero-sub">A party game for horrible people. Play on your own phone, synced live across any room.</p>
             </div>
             <div class="card-mark">${CARD_MARK_SVG(true)} REAL-TIME MULTIPLAYER</div>
