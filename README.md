@@ -1,6 +1,16 @@
 # Cards Against Humanity — Multiplayer Web App
 
+> **Disclaimer & Content Warning**
+>
+> - **No Affiliation:** This is an independent, non-commercial fan project. I am in no way affiliated with, endorsed by, or sponsored by **Cards Against Humanity LLC**. Visit their official website at [cardsagainsthumanity.com](https://www.cardsagainsthumanity.com/).
+> - **Mature Content & Language:** Like the original game, the cards in this project cover sensitive, offensive, and taboo topics and include explicit, harsh language. It is intended strictly for adult players who are comfortable with dark humor.
+> - **Support the Real Company:** Cards Against Humanity is genuinely a great company—if you enjoy the game, please support them by buying an official copy from [cardsagainsthumanity.com](https://www.cardsagainsthumanity.com/). They also make a free print-and-play PDF of the game available for anyone to download, and their official website links to free online versions as well.
+
+---
+
 A minimalist, real-time multiplayer implementation of Cards Against Humanity designed to be played on each player's own device. Built with a zero-dependency static frontend and synchronized over WebSockets using **Cloudflare Workers** and **Durable Objects**.
+
+Play it [here](https://adrien.renggli.dev/Cards-Against-Humanity/).
 
 ## Features
 
