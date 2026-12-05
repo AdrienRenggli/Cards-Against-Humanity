@@ -3,10 +3,12 @@
   "name": "cah-party",
   "main": "src/index.js",
   "compatibility_date": "2026-12-05",
+  /*
   "assets": {
     "directory": "./public",
     "binding": "ASSETS"
   },
+  */
   "durable_objects": {
     "bindings": [
       {

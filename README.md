@@ -82,7 +82,7 @@ npx wrangler tail
    ```
 3. Push `index.html` to your GitHub repository (either at the root of `main` or inside `/docs`).
 4. Go to **Repository Settings → Pages**, set **Source** to **Deploy from a branch**, select `main` and `/` (or `/docs`), and save.
-5. *(Optional)* Remove the `"assets"` block from `wrangler.jsonc` and re-run `npx wrangler deploy` so Cloudflare only serves the WebSocket API.
+5. *(Optional)* Add the `"assets"` block from `wrangler.jsonc` and re-run `npx wrangler deploy` so Cloudflare serves the WebSocket API, and the page. 
 
 ## Customizing the Deck
 
