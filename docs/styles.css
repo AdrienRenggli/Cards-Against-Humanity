@@ -20,8 +20,14 @@
   -webkit-tap-highlight-color: transparent;
 }
 
-html, body {
+html {
   height: 100%;
+}
+
+body {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
   background: var(--off-white);
   color: var(--black);
   font-family: var(--font);
@@ -35,7 +41,7 @@ button, input {
 }
 
 .app {
-  min-height: 100%;
+  flex: 1;
   display: flex;
   flex-direction: column;
 }
@@ -123,7 +129,7 @@ button, input {
 
 /* Home Screen */
 .home-wrap {
-  min-height: calc(100vh - 60px);
+  flex: 1;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -290,6 +296,7 @@ button, input {
   font-weight: 700;
   line-height: 1.28;
   letter-spacing: -0.025em;
+  white-space: pre-line;
 }
 
 .cah-card.white {
@@ -783,5 +790,54 @@ button, input {
 }
 
 .disclaimer-list a:hover {
+  opacity: 0.7;
+}
+
+/* Site Footer */
+.site-footer {
+  border-top: 1px solid var(--gray-1);
+  background: var(--white);
+  padding: 16px 18px;
+}
+
+.site-footer-inner {
+  max-width: 1040px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px 12px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--gray-3);
+}
+
+.github-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--black);
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.github-link:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.footer-sep {
+  color: var(--gray-2);
+}
+
+.footer-note a {
+  color: var(--black);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.footer-note a:hover {
   opacity: 0.7;
 }
