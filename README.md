@@ -115,3 +115,8 @@ Use `_` in black cards to render inline blanks and set `pick` to match the numbe
 ## Disclaimer
 
 This is an unofficial, non-commercial fan project and is not affiliated with, endorsed by, or sponsored by Cards Against Humanity LLC.
+
+## License
+
+- **Source Code (`index.html`, `styles.css`, `app.js`, `src/index.js`, `wrangler.jsonc`):** Licensed under the [MIT License](./LICENSE).
+- **Card Content (`src/deck.js`):** Adapted from [Cards Against Humanity](https://www.cardsagainsthumanity.com/) and licensed under the [Creative Commons Attribution-NonCommercial-ShareAlike 2.0 Generic License (CC BY-NC-SA 2.0)](https://creativecommons.org/licenses/by-nc-sa/2.0/). Commercial use is strictly prohibited.
