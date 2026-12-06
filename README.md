@@ -10,7 +10,7 @@
 
 A minimalist, real-time multiplayer implementation of Cards Against Humanity designed to be played on each player's own device. Built with a zero-dependency static frontend and synchronized over WebSockets using **Cloudflare Workers** and **Durable Objects**.
 
-Play it [here](https://adrien.renggli.dev/Cards-Against-Humanity/).
+Play it [here](https://adrien.renggli.dev/Deck-Against-Humanity/).
 
 ## Features
 
